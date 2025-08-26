@@ -1,23 +1,35 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.1.1">
   <diagram name="第 1 页" id="e1RJDsWnEQQpcB9_GBzK">
-    <mxGraphModel dx="856" dy="914" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1556" dy="1662" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="_KgCh33ojP4-NWultYY9-2" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="205" y="320" width="120" height="60" as="geometry" />
+        <mxCell id="_KgCh33ojP4-NWultYY9-2" value="" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="505" y="360" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="_KgCh33ojP4-NWultYY9-4" value="&lt;br&gt;ST21NFCDXBGARA7&amp;nbsp; ST21NFCDDBGARA9&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
-          <mxGeometry x="430" y="160" width="200" height="80" as="geometry" />
+        <mxCell id="_KgCh33ojP4-NWultYY9-4" value="&lt;br&gt;ST21NFCDXBGARA7&amp;nbsp; ST21NFCDDBGARA9&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="730" y="200" width="200" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="_KgCh33ojP4-NWultYY9-5" value="ST25R3916B-AQET" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
-          <mxGeometry x="700" y="160" width="180" height="80" as="geometry" />
+        <mxCell id="_KgCh33ojP4-NWultYY9-5" value="ST25R3916B-AQET" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="200" width="180" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="_KgCh33ojP4-NWultYY9-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_KgCh33ojP4-NWultYY9-6" target="_KgCh33ojP4-NWultYY9-2">
+        <mxCell id="_KgCh33ojP4-NWultYY9-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="_KgCh33ojP4-NWultYY9-6" target="_KgCh33ojP4-NWultYY9-2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="_KgCh33ojP4-NWultYY9-6" value="CLRC663+ (NXP)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
-          <mxGeometry x="180" y="160" width="170" height="80" as="geometry" />
+        <mxCell id="_KgCh33ojP4-NWultYY9-6" value="CLRC663+ (NXP)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" parent="1" vertex="1">
+          <mxGeometry x="480" y="200" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dUkXCxZK4c4j7KbqO2k--1" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;NFC芯片工作流程图&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="530" y="60" width="600" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dUkXCxZK4c4j7KbqO2k--2" value="信息来源：网络、ChatGPT" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="960" y="120" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dUkXCxZK4c4j7KbqO2k--3" value="PN5180 (NXP)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="235" y="200" width="170" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dUkXCxZK4c4j7KbqO2k--4" value="Proxmark3" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="200" width="170" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
